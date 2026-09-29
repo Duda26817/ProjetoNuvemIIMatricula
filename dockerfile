@@ -7,8 +7,7 @@ WORKDIR /app
 # Copia os arquivos de configuração do Gradle e o código fonte
 COPY . .
 
-# Dá permissão para executar o gradlew e faz o build do projeto gerando o .jar
-RUN ./gradlew bootJar --no-daemon
+RUN chmod +x ./gradlew && ./gradlew bootJar --no-daemon
 
 # Expõe a porta padrão da aplicação Spring Boot
 EXPOSE 8080
