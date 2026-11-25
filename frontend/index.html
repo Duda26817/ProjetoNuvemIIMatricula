@@ -159,7 +159,7 @@
         // Caminho relativo: o Nginx do container "frontend" encaminha /api/*
         // para o container "api" (camada de aplicação), então o navegador
         // nunca chama a API diretamente nem precisa saber seu endereço/porta.
-        const API_BASE = '/api';
+        const API_BASE = 'https://projetonuvemiimatricula.onrender.com';
 
         document.querySelectorAll('.tab-btn').forEach(btn => {
             btn.addEventListener('click', () => {
