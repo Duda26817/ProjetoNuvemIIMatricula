@@ -9,6 +9,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/disciplinas")
+@CrossOrigin(origins = "*")
 public class DisciplinaController {
 
     @Autowired
